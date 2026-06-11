@@ -1,7 +1,7 @@
 # Script para conectar o repositório local ao GitHub e fazer push
 # Repositório: https://github.com/Nailehts/coopstar.git
 
-$REPO_URL = "https://github.com/Nailehts/coopstar.git"
+$REPO_URL = "https://github.com/fabiotoniati/coopstar-2604.git"
 $BRANCH = "master"
 
 Write-Host "=== Conectando ao repositório remoto ===" -ForegroundColor Cyan
